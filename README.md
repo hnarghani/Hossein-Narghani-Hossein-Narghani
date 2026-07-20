@@ -34,25 +34,34 @@
 
 ### 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Hossein-Narghani&show_icons=true&theme=dark"/>
+<p align=“center”>
+
+<img src=“https://github-readme-stats.vercel.app/api?username=hnarghani&show_icons=true&theme=dark”/>
+
 </p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hossein-Narghani&layout=compact&theme=dark"/>
+
+<p align=“center”>
+
+<img src=“https://github-readme-stats.vercel.app/api/top-langs/?username=hnarghani&layout=compact&theme=dark”/>
+
 </p>
 
 ---
 
 ### 🏆 Trophies
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Hossein-Narghani&theme=darkhub&no-frame=true&row=1"/>
+<p align=“center”>
+
+<img src=“https://github-profile-trophy.vercel.app/?username=hnarghani&theme=darkhub&no-frame=true&row=1”/>
+
 </p>
 
 ---
 
 ### 📈 Contribution Graph
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Hossein-Narghani&theme=github-dark"/>
+<p align=“center”>
+
+<img src=“https://github-readme-activity-graph.vercel.app/graph?username=hnarghani&theme=github-dark”/>
+
 </p>
