@@ -1,9 +1,8 @@
-# Hossein-Narghani-Hossein-Narghan
 <h1 align="center">Hi 👋, I'm Hossein Narghani</h1>
 <h3 align="center">Senior Data Engineer | Educator | Big Data & Lakehouse Architect</h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Hossein-Narghani&color=blue&style=flat-square" alt="profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=hnarghani&color=blue&style=flat-square" alt="profile views"/>
 </p>
 
 <p align="center">
@@ -34,34 +33,25 @@
 
 ### 📊 GitHub Stats
 
-<p align=“center”>
-
-<img src=“https://github-readme-stats.vercel.app/api?username=hnarghani&show_icons=true&theme=dark”/>
-
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=hnarghani&show_icons=true&theme=dark"/>
 </p>
-
-<p align=“center”>
-
-<img src=“https://github-readme-stats.vercel.app/api/top-langs/?username=hnarghani&layout=compact&theme=dark”/>
-
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hnarghani&layout=compact&theme=dark"/>
 </p>
 
 ---
 
 ### 🏆 Trophies
 
-<p align=“center”>
-
-<img src=“https://github-profile-trophy.vercel.app/?username=hnarghani&theme=darkhub&no-frame=true&row=1”/>
-
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=hnarghani&theme=darkhub&no-frame=true&row=1"/>
 </p>
 
 ---
 
 ### 📈 Contribution Graph
 
-<p align=“center”>
-
-<img src=“https://github-readme-activity-graph.vercel.app/graph?username=hnarghani&theme=github-dark”/>
-
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=hnarghani&theme=github-dark"/>
 </p>
