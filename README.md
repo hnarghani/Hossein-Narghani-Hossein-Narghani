@@ -1,57 +1,61 @@
-<h1 align="center">Hi 👋, I'm Hossein Narghani</h1>
-<h3 align="center">Senior Data Engineer | Educator | Big Data & Lakehouse Architect</h3>
+<h1 align="center">Hossein Narghani</h1>
+<h4 align="center">Senior Data Engineer · Data Architect · Educator</h4>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=hnarghani&color=blue&style=flat-square" alt="profile views"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=2CA5E0&center=true&vCenter=true&width=600&lines=Building+scalable+Lakehouse+architectures;Spark+%2B+Flink+%2B+Kafka+%2B+Iceberg;Mentoring+the+next+generation+of+data+engineers"/>
 </p>
 
 <p align="center">
-  <a href="https://t.me/Hossein_Narghani"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white"/></a>
-  <a href="https://t.me/Data_Mohendes"><img src="https://img.shields.io/badge/Data_Mohendes-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/hossein-narghani/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://t.me/Hossein_Narghani"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=flat-square&logo=telegram&logoColor=white"/></a>
+  <a href="https://t.me/Data_Mohendes"><img src="https://img.shields.io/badge/Data_Mohendes_Group-2CA5E0?style=flat-square&logo=telegram&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/hossein-narghani/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white"/></a>
+  <img src="https://komarev.com/ghpvc/?username=hnarghani&color=blue&style=flat-square"/>
 </p>
 
 ---
 
-### 🔧 Tech Stack
+### 👨‍💻 About
 
-**Data Engineering:** Apache Spark · Flink · Kafka · Airflow · dbt  
-**Lakehouse:** Apache Iceberg · Paimon · Nessie · MinIO · SeaweedFS  
-**Databases:** SQL Server · ClickHouse · Redis · RocksDB  
-**Infra:** Docker · Linux · Hadoop · Databricks  
-**Viz:** Power BI
+I design and build **Lakehouse & Big Data platforms** end-to-end — from ingestion (CDC, Kafka) to storage (Iceberg, Paimon) to compute (Spark, Flink) and governance. I care deeply about **fundamentals**: correct data modeling, systematic debugging, and testable pipelines over hype-driven tooling.
 
 ---
 
-### 🔬 Currently Researching
+### 🏗️ Architecture Focus
 
-- Databricks Lakeflow & Agentic LLM Workflows
-- Apache Paimon + Nessie (Open Lakehouse Catalog)
-- Flink-based Backfill Pipelines
+| Layer | Technologies |
+|---|---|
+| **Ingestion & Streaming** | Kafka · Flink · Debezium/CDC |
+| **Lakehouse & Table Formats** | Apache Iceberg · Paimon · Nessie |
+| **Storage** | MinIO · SeaweedFS · HDFS |
+| **Compute Engines** | Apache Spark (AQE, Broadcast Joins) · Flink |
+| **Warehousing / OLAP** | SQL Server · ClickHouse |
+| **Orchestration** | Airflow |
+| **Serving / Cache** | Redis · RocksDB |
+| **Transformation** | dbt |
+| **Visualization** | Power BI |
+
+---
+
+### 🔬 Currently Building / Researching
+
+- ⚙️ Flink-based backfill pipelines for historical data reprocessing
+- 🧊 Paimon + Nessie as an open Lakehouse catalog alternative to Hive Metastore
+- 🤖 Agentic LLM workflows for data engineering automation
+- 🧪 Databricks Lakeflow evaluation
 
 ---
 
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=hnarghani&show_icons=true&theme=dark"/>
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hnarghani&layout=compact&theme=dark"/>
+  <img height="165" src="https://YOUR-VERCEL-INSTANCE.vercel.app/api?username=hnarghani&show_icons=true&theme=dark&hide_border=true"/>
+  <img height="165" src="https://YOUR-VERCEL-INSTANCE.vercel.app/api/top-langs/?username=hnarghani&layout=compact&theme=dark&hide_border=true"/>
 </p>
 
 ---
 
-### 🏆 Trophies
+### 📫 Reach Out
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=hnarghani&theme=darkhub&no-frame=true&row=1"/>
-</p>
+Open to discussions on Data Architecture, Spark performance tuning, and Lakehouse design.
 
----
-
-### 📈 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=hnarghani&theme=github-dark"/>
-</p>
+**Telegram:** [@Hossein_Narghani](https://t.me/Hossein_Narghani) · **LinkedIn:** [hossein-narghani](https://www.linkedin.com/in/hossein-narghani/)
