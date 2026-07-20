@@ -1,4 +1,4 @@
-# Hossein-Narghani-Hossein-Narghani
+# Hossein-Narghani-Hossein-Narghan
 <h1 align="center">Hi 👋, I'm Hossein Narghani</h1>
 <h3 align="center">Senior Data Engineer | Educator | Big Data & Lakehouse Architect</h3>
 
